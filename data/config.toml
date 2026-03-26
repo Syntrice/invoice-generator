@@ -1,0 +1,27 @@
+[generation]
+invoice_count = 50
+output_dir = "output"
+products_dir = "products"
+price_min = 1.50
+price_max = 15.00
+quantity_min = 1.0
+quantity_max = 20.0
+units = ["kg", "case", "box", "pack", "tray", "bag", "can", "each", "litre"]
+vat_rates = [0.20]
+start_date = 2022-01-01
+end_date = 2026-02-28
+# payment_terms = ["Net 30", "Net 60", "Due on receipt", "Net 14"]
+due_date_days_min = 14
+due_date_days_max = 60
+invoice_total_min = 25.00
+invoice_total_max = 250.00
+currency_symbol = "£"
+
+customers = [
+    "St Mary's School",
+    "The Royal Hotel",
+    "City General Hospital",
+    "Parkside Catering Ltd",
+    "Sunrise Care Home",
+    "The Grand Bistro",
+]

@@ -8,10 +8,15 @@ authors = [
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
+    "fpdf2 (>=2.8.7,<3.0.0)",
+    "click (>=8.3.1,<9.0.0)"
 ]
 
 [tool.poetry]
 packages = [{include = "invoice_generator", from = "src"}]
+
+[tool.poetry.scripts]
+invoice-generator = "invoice_generator.cli:cli"
 
 [build-system]
 requires = ["poetry-core>=2.0.0,<3.0.0"]
